@@ -1,0 +1,12 @@
+.contenedor {
+    max-width: 50%;
+    margin: 0 auto;
+    border: solid 1px;          *lo unico que no pude hacer es ponerle borde al cv para que parezca una hoja*
+    color: black;
+    padding: 100px;
+}
+.borde {
+    border-bottom: solid 3px;
+    color: blue;
+    padding-top: 15px;
+}
